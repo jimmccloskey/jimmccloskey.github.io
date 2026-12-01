@@ -1,0 +1,13 @@
+
+    <div class="navbar">
+
+      <ul>
+       <li><a href="./background.html">Background Material</a></li>
+       <li><a href="./core.html">Core Readings</a></li>
+       <li><a href="./handouts.html">Handouts</a></li> 
+       <li><a href="./slides.html">Slides</a></li>
+       <li><a href="./other.html">Other Reading</a></li>
+       <li><a href="../index.html">Back</li>
+      </ul>
+
+    </div><!--end navbar-->
